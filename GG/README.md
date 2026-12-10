@@ -6,7 +6,7 @@ Ovaj dokument sadrži pregled bodovanja, uslove za izlazak na usmeni ispit i ras
 
 ## 📊 Rezultati
 
-Rezultate možete pronaći na ovom linku: https://docs.google.com/spreadsheets/d/1tXil9QMHfzu7vMW_FbIKcEuM0HeTV8FFjlpueFEwKHk/edit?usp=sharing
+U tabeli ispod su dostupni rezultati K1 iz MiSS-a: https://docs.google.com/spreadsheets/d/1tXil9QMHfzu7vMW_FbIKcEuM0HeTV8FFjlpueFEwKHk/edit?usp=sharing.
 
 ---
 
